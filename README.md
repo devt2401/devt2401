@@ -42,10 +42,8 @@ A 16-step drum machine. Every sound is made in code, and each beat can be shared
 
 ## What I've used
 
-| | |
-| :- | :- |
-| **Languages** | C, C++ for Arduino, JavaScript, HTML and CSS |
-| **Hardware** | ESP32-C3, Arduino Uno, touchscreens, RFID, servos, distance and soil sensors |
-| **Tools** | Arduino IDE, Node.js, Git, GitHub Pages, Velxio |
+- **Languages:** C, C++ for Arduino, JavaScript, HTML and CSS
+- **Hardware:** ESP32-C3, Arduino Uno, touchscreens, RFID, servos, distance and soil sensors
+- **Tools:** Arduino IDE, Node.js, Git, GitHub Pages, Velxio
 
 The lock, the sensors, the web tools and the bill splitter all come with automated tests. The Arduino code is tested on a simulated board.
