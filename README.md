@@ -36,6 +36,10 @@ A 16-step drum machine. Every sound is made in code, and each beat can be shared
 </tr>
 </table>
 
+## Team project
+
+**[Don't Get Scammed](https://dontgetscammed.ai)** is a free website that helps travellers spot tourist scams, searchable by country, city and type of scam. It is built by a small team with Next.js and TypeScript. My work includes the country and city pages, a When to go calendar, the blog, and checking scam entries against their sources.
+
 ## More projects
 
 - [Plant waterer](https://github.com/devt2401/plant-waterer): waters dry soil, and stops itself if the water isn't getting through
@@ -44,9 +48,10 @@ A 16-step drum machine. Every sound is made in code, and each beat can be shared
 
 ## What I've used
 
-- **Languages:** C, C++ for Arduino, JavaScript, HTML and CSS
+- **Languages:** C, C++ for Arduino, JavaScript, TypeScript, SQL, HTML and CSS
 - **Hardware:** ESP32-C3, Arduino Uno, touchscreens, RFID, servos, distance and soil sensors
-- **Tools:** Arduino IDE, Node.js, Git, GitHub Pages, Velxio
+- **Web:** React, Next.js, Node.js, PostgreSQL, Supabase, SEO
+- **Tools:** Arduino IDE, Git, GitHub Pages, Velxio
 
 The lock, the sensors, the web tools and the bill splitter all come with automated tests. The Arduino code is tested on a simulated board.
 
