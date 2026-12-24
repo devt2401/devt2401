@@ -1,6 +1,8 @@
-I'm a student who builds electronics and small web tools. I like projects you can pick up and use, from an RFID door lock to a drum machine that runs in your browser.
+# Devavrat Tiwari
 
-**Open to work.** You can reach me at the email on this profile.
+I'm a third-year Electronics and Telecommunication engineering student in Mumbai. I build electronics and small web tools, from an RFID door lock to a drum machine that runs in your browser.
+
+**Open to work.** Message me on [LinkedIn](https://www.linkedin.com/in/devavrat-tiwari-4bb452415/) or use the email on this profile.
 
 ## Featured projects
 
@@ -47,3 +49,9 @@ A 16-step drum machine. Every sound is made in code, and each beat can be shared
 - **Tools:** Arduino IDE, Node.js, Git, GitHub Pages, Velxio
 
 The lock, the sensors, the web tools and the bill splitter all come with automated tests. The Arduino code is tested on a simulated board.
+
+## Education
+
+**Atharva College of Engineering, Mumbai**<br>
+Bachelor of Engineering, Electronics and Telecommunication, 2024 to present<br>
+CGPA: 7.77
