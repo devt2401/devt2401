@@ -38,7 +38,7 @@ A 16-step drum machine. Every sound is made in code, and each beat can be shared
 
 ## Team project
 
-**[Don't Get Scammed](https://dontgetscammed.ai)** is a free website that helps travellers spot tourist scams, searchable by country, city and type of scam. It is built by a small team with Next.js and TypeScript. My work includes the country and city pages, a When to go calendar, the blog, and checking scam entries against their sources.
+**[Don't Get Scammed](https://dontgetscammed.ai)** is a free website that helps travellers spot tourist scams, searchable by country, city and type of scam. It is built by a small team with Next.js and TypeScript. My work includes the country and city pages, a When to go calendar, the blog, and checking scam entries against their sources. I also handle social media and PR with content creators, and have contacted 250 of them by email.
 
 ## More projects
 
